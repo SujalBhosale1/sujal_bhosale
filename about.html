@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Sujal Bhosale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <nav>
+        <div class="logo">SB</div>
+        <div class="hamburger">☰</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="text-gradient hidden">About Me</h1>
+
+        <!-- Intro & Stats -->
+        <div class="about-grid hidden" style="margin-bottom: 3rem;">
+            <div class="bio card">
+                <h2>Who I Am</h2>
+                <p>Hello! I'm Sujal Bhosale, a Computer Science & Business Systems student with a fiery passion for
+                    technology. I'm exploring the intersection of AI, Web Development, and Healthcare Tech.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number counter" data-target="7">0</div>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number counter" data-target="20">0</div>
+                        <p>Skills</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number counter" data-target="200">0</div>
+                        <p>Study Hours</p>
+                    </div>
+                </div>
+            </div>
+            <div class="education card">
+                <h2>🎓 Education</h2>
+                <h4>JSPM’s Rajarshi Shahu College of Engineering</h4>
+                <p class="text-gradient" style="font-weight: 600;">B.Tech. in Computer Science and Business Systems</p>
+                <span class="text-muted">2023 – 2027</span>
+                <br><br>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;">⚡ Studying core subjects: DSA, DBMS, OS, AI, and Computer
+                        Architecture.</li>
+                    <li style="margin-bottom: 0.5rem;">⚡ Completed courses in ML, Data Science, and Full Stack
+                        Development.</li>
+                    <li>⚡ Strong foundation in C/C++ with a focus on problem-solving and system-level thinking.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- What Drives Me -->
+        <div class="card hidden" style="margin-bottom: 2rem;">
+            <h2>💡 What Drives Me</h2>
+            <div class="grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding: 1rem 0;">
+                <div style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 10px;">
+                    <h4>Curiosity</h4>
+                    <p style="font-size: 0.9rem;">To understand how systems work internally.</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 10px;">
+                    <h4>Passion</h4>
+                    <p style="font-size: 0.9rem;">For building clean, scalable, and meaningful projects.</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 10px;">
+                    <h4>Interest</h4>
+                    <p style="font-size: 0.9rem;">In AI-driven and healthcare-focused applications.</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 10px;">
+                    <h4>Growth</h4>
+                    <p style="font-size: 0.9rem;">Constant desire to grow as a better engineer every day.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technical Snapshot -->
+        <div class="card hidden" style="margin-bottom: 2rem;">
+            <h2>🛠️ Technical Snapshot</h2>
+            <div class="tech-stack" style="margin-top: 1rem;">
+                <div style="margin-bottom: 1rem;">
+                    <strong>Languages:</strong>
+                    <span class="tech-tag">C</span> <span class="tech-tag">C++</span> <span
+                        class="tech-tag">Python</span> <span class="tech-tag">Java</span> <span
+                        class="tech-tag">JavaScript</span>
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <strong>Web:</strong>
+                    <span class="tech-tag">HTML</span> <span class="tech-tag">CSS</span> <span class="tech-tag">React
+                        (Basics)</span>
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <strong>Data & AI:</strong>
+                    <span class="tech-tag">Pandas</span> <span class="tech-tag">NumPy</span> <span
+                        class="tech-tag">Matplotlib</span> <span class="tech-tag">ML Fundamentals</span>
+                </div>
+                <div>
+                    <strong>Tools:</strong>
+                    <span class="tech-tag">Git</span> <span class="tech-tag">GitHub</span> <span class="tech-tag">VS
+                        Code</span> <span class="tech-tag">IntelliJ</span> <span class="tech-tag">Jupyter</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Beyond Code & Goal -->
+        <div class="grid hidden">
+            <div class="card">
+                <h2>🌱 Beyond Code</h2>
+                <p>Apart from technical skills, I actively work on improving my communication and public speaking
+                    abilities, understanding that strong engineers also need to explain ideas clearly and collaborate
+                    effectively.</p>
+            </div>
+            <div class="card">
+                <h2>🎯 Career Goal</h2>
+                <p>My goal is to grow into a full-stack and AI-focused developer who builds technology that solves
+                    real-world problems—especially in healthcare, automation, and intelligent systems.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
